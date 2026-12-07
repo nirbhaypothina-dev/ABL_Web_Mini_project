@@ -78,7 +78,7 @@ Complete project documentation (Project Title, Objective, Introduction, Brief De
 
 ## Author
 
-- **Name:** [Your Name]
-- **Roll Number:** [Your Roll Number]
-- **Department / Institution:** [Department Name], [Institution Name]
+- **Name:** P.Nirbhayanjan
+- **Roll Number:** 26000998
+- **Department / Institution:** CSM, NRI UNIVERSITY
 - **Course:** Web Development – Individual Mini Project
