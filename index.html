@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ChapterOne Online Book Store - Discover fiction, self-help, technology, and history books at student-friendly prices.">
+  <title>ChapterOne - Online Book Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="logo">Chapter<span>One</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#books">Bestsellers</a></li>
+          <li><a href="#catalog">Price List</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-box">
+        <div class="hero-text">
+          <span class="hero-tag">Curated Online Bookstore</span>
+          <h1>Discover Your Next Favorite Book</h1>
+          <p>
+            Explore a wide collection of fiction, self-help, technology, and academic books
+            at affordable prices with fast doorstep delivery.
+          </p>
+          <div class="hero-actions">
+            <a href="#books" class="btn">Explore Books</a>
+            <a href="#contact" class="btn btn-outline">Request a Book</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>4 Genres</strong>
+              <span>Carefully Curated</span>
+            </div>
+            <div class="highlight-item">
+              <strong>20% Off</strong>
+              <span>Student Special</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Fast Delivery</strong>
+              <span>To Your Doorstep</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="images/hero-books.jpg" alt="Warm modern bookstore interior with oak bookshelves and reading area">
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">Book Categories</h2>
+        <p class="section-subtitle">Browse titles handpicked for students, professionals, and everyday readers.</p>
+        <div class="card-row categories-row">
+          <article class="category-card">
+            <span class="category-code">01</span>
+            <h3>Fiction</h3>
+            <p>Novels, thrillers, and classic literature.</p>
+          </article>
+          <article class="category-card">
+            <span class="category-code">02</span>
+            <h3>Self-Help</h3>
+            <p>Books on habits, focus, and personal growth.</p>
+          </article>
+          <article class="category-card">
+            <span class="category-code">03</span>
+            <h3>Technology</h3>
+            <p>Programming, web design, and computer science.</p>
+          </article>
+          <article class="category-card">
+            <span class="category-code">04</span>
+            <h3>History</h3>
+            <p>Biographies, world history, and discoveries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestselling Books Section -->
+    <section id="books" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Bestselling Books</h2>
+        <p class="section-subtitle">Popular titles loved by our student and reader community.</p>
+        <div class="card-row books-row">
+
+          <!-- Book 1 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book1.jpg" alt="Atomic Habits book cover by James Clear">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">Self-Help</span>
+              <h3>Atomic Habits</h3>
+              <p class="author">By James Clear</p>
+              <p class="price">&#8377;449</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book2.jpg" alt="The Psychology of Money book cover by Morgan Housel">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">Self-Help</span>
+              <h3>The Psychology of Money</h3>
+              <p class="author">By Morgan Housel</p>
+              <p class="price">&#8377;329</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book3.jpg" alt="The Alchemist book cover by Paulo Coelho">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">Fiction</span>
+              <h3>The Alchemist</h3>
+              <p class="author">By Paulo Coelho</p>
+              <p class="price">&#8377;279</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book4.jpg" alt="Clean Code book cover by Robert C. Martin">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">Technology</span>
+              <h3>Clean Code</h3>
+              <p class="author">By Robert C. Martin</p>
+              <p class="price">&#8377;899</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <!-- Book 5 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book5.jpg" alt="Deep Work book cover by Cal Newport">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">Self-Help</span>
+              <h3>Deep Work</h3>
+              <p class="author">By Cal Newport</p>
+              <p class="price">&#8377;369</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <!-- Book 6 -->
+          <article class="book-card">
+            <div class="book-cover">
+              <img src="images/book6.jpg" alt="Sapiens book cover by Yuval Noah Harari">
+            </div>
+            <div class="book-info">
+              <span class="genre-badge">History</span>
+              <h3>Sapiens</h3>
+              <p class="author">By Yuval Noah Harari</p>
+              <p class="price">&#8377;499</p>
+              <a href="#contact" class="btn-small">Order Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Offer Banner -->
+    <section class="offer-banner">
+      <div class="container offer-content">
+        <div>
+          <span class="offer-pill">Limited Time</span>
+          <h2>Student Special Offer</h2>
+          <p>Buy 2 books and get 20% off on your 3rd book. Valid on all genres!</p>
+        </div>
+        <a href="#contact" class="btn btn-accent">Claim Offer</a>
+      </div>
+    </section>
+
+    <!-- Quick Price List Table (Semantic HTML Table) -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <h2 class="section-title">Quick Price List</h2>
+        <p class="section-subtitle">Compare our bestselling titles, categories, and prices at a glance.</p>
+        <div class="table-wrapper">
+          <table class="catalog-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th class="price-col">Price</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><strong>Atomic Habits</strong></td>
+                <td>James Clear</td>
+                <td>Self-Help</td>
+                <td class="price-col">&#8377;449</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><strong>The Psychology of Money</strong></td>
+                <td>Morgan Housel</td>
+                <td>Self-Help</td>
+                <td class="price-col">&#8377;329</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><strong>The Alchemist</strong></td>
+                <td>Paulo Coelho</td>
+                <td>Fiction</td>
+                <td class="price-col">&#8377;279</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td><strong>Clean Code</strong></td>
+                <td>Robert C. Martin</td>
+                <td>Technology</td>
+                <td class="price-col">&#8377;899</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td><strong>Deep Work</strong></td>
+                <td>Cal Newport</td>
+                <td>Self-Help</td>
+                <td class="price-col">&#8377;369</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td><strong>Sapiens</strong></td>
+                <td>Yuval Noah Harari</td>
+                <td>History</td>
+                <td class="price-col">&#8377;499</td>
+                <td><span class="status-badge">In Stock</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reader Reviews Section -->
+    <section id="reviews" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Customer Reviews</h2>
+        <p class="section-subtitle">What readers say about shopping with ChapterOne.</p>
+        <div class="card-row reviews-row">
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              "Books arrived in great condition and on time. Very easy to browse."
+            </blockquote>
+            <h4>&mdash; Ananya Rao</h4>
+          </article>
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              "Great discounts on programming and academic books. Highly recommended."
+            </blockquote>
+            <h4>&mdash; Karthik Reddy</h4>
+          </article>
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              "Loved the collection of novels and the student discount offer."
+            </blockquote>
+            <h4>&mdash; Meera Nair</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Book Request Form -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Us / Request a Book</h2>
+        <p class="section-subtitle">Place an order request or ask for any book title you are looking for.</p>
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="genre">Preferred Category</label>
+          <select id="genre" name="genre">
+            <option value="">-- Select a category --</option>
+            <option value="fiction">Fiction</option>
+            <option value="self-help">Self-Help</option>
+            <option value="technology">Technology</option>
+            <option value="history">History</option>
+            <option value="other">Other / General Query</option>
+          </select>
+
+          <label for="message">Book Name or Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write the book title or your query..." required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Submit Request</button>
+            <button type="reset" class="btn btn-outline">Clear Form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-box">
+      <div class="footer-brand">
+        <span class="logo">Chapter<span>One</span></span>
+        <p>Your student-friendly online bookstore for fiction, self-help, technology, and history.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#books">Bestsellers</a></li>
+          <li><a href="#catalog">Price List</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ChapterOne Online Book Store. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
